@@ -15,7 +15,8 @@ Next, you need to clone your fork to your local computer:
 4. Open a command line window ("Terminal" on Mac, or "Command Prompt" on Windows)
 5. Navigate to the directory where you want to put the local copy
     - Use `pwd` to see where you currently are ("present working directory")
-    - Use `cd` to change to another directory (for example `cd documents` to move to a directory called `documents` in the current directory)
+    - Use `cd` to change to another directory  
+      (for example `cd documents` to move to a directory called `documents` in the current directory)
     - Use `cd ..` to move up to a higher level directory
 6. Type `git clone ` and paste the URL from your fork  
    (for example `git clone https://github.com/your_github_username/gre-training.git`)
