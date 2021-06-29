@@ -2,7 +2,7 @@ Before starting to edit gardens or create new gardens, you will need get a copy 
 
 First, you need to fork the repo into your own GitHub account:
 
-1. Go to the main GRE training repo at https://github.com/roman-gardens/gre-training
+1. Go to the main GRE training repo at https://github.com/roman-gardens/gre-training  
    (or https://github.com/roman-gardens/gre if you are ready to work on the real thing)
 2. Click the "Fork" button in the top right
 3. (you may need to select your GitHub account)
