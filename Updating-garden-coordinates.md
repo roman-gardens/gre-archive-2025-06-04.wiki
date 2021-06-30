@@ -19,3 +19,5 @@ To assist in this process, some special features are available when previewing t
 8. Check the new location on the map on localhost.
 
 Here is a [short video demonstration of the process](https://user-images.githubusercontent.com/3355358/124003827-5becaa00-d9a5-11eb-9ae4-20937d8e15fd.mp4)
+
+https://youtube.com/embed/jTEpoJ6HWok
