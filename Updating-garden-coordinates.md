@@ -3,7 +3,7 @@ The point coordinates for each garden are stored in the front matter at the top 
 latlon: [ 41.887578, 12.487496 ]
 ```
 
-In many cases, the coordinates for articles were acquired by an automated process that matched a place name in the article to a Pleiades entry of the same name.  Most of the time, this give us a point that is at least near the actual garden, but sometimes the point you see on the website map can be completely wrong, or might not display at all (if the coordinates are `[ 0, 0 ]`, meaning unknown).
+In many cases, the coordinates for articles were acquired by an automated process that matched a place name in the article to a Pleiades entry of the same name.  Most of the time, this gives us a point that is at least near the actual garden, but sometimes the point you see on the website map can be completely wrong, or might not display at all (if the coordinates are `[ 0, 0 ]`, meaning unknown).
 
 To update the point location, you only need to update the coordinates in the markdown, and the map will update automatically.
 
