@@ -15,7 +15,7 @@ Before starting to edit gardens or create new gardens, you will need get a copy 
 3. Click the clipboard icon to copy the URL  
    (for example `https://github.com/your_github_username/gre-training.git`)
 4. Open a command line window  
-   ("Terminal" on Mac, or "Command Prompt" on Windows)
+   ("Command Prompt" on Windows, or "Terminal" on Mac)
 5. Navigate to the directory/folder where you want to put the local copy -- some helpful commands:
 
     | Windows | Mac/Linux | Description |
