@@ -9,10 +9,13 @@ Before starting to edit gardens or create new gardens, you will need get a copy 
 
 **Second, clone your fork** to your local computer:
 
-1. From your own fork of the repo (for example `https://github.com/your_github_username/gre-training`)
+1. From your own fork of the repo  
+   (for example `https://github.com/your_github_username/gre-training`)
 2. Click on the green "Code" button
-3. Copy the clipboard icon to copy the URL (for example `https://github.com/your_github_username/gre-training.git`)
-4. Open a command line window ("Terminal" on Mac, or "Command Prompt" on Windows)
+3. Copy the clipboard icon to copy the URL  
+   (for example `https://github.com/your_github_username/gre-training.git`)
+4. Open a command line window  
+   ("Terminal" on Mac, or "Command Prompt" on Windows)
 5. Navigate to the directory where you want to put the local copy
     - Use `pwd` to see where you currently are ("present working directory")
     - Use `cd` to change to another directory  
