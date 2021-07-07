@@ -16,11 +16,15 @@ Before starting to edit gardens or create new gardens, you will need get a copy 
    (for example `https://github.com/your_github_username/gre-training.git`)
 4. Open a command line window  
    ("Terminal" on Mac, or "Command Prompt" on Windows)
-5. Navigate to the directory where you want to put the local copy
-    - Use `pwd` to see where you currently are ("present working directory")
-    - Use `cd` to change to another directory  
-      (for example `cd documents` to move to a directory called `documents` in the current directory)
-    - Use `cd ..` to move up to a higher level directory
+5. Navigate to the directory/folder where you want to put the local copy -- some helpful commands:
+
+    | Windows | Mac/Linux | Description |
+    | - | - | - |
+    | `cd` | `pwd` | see where you currently are ("present working directory") |
+    | `cd x` | `cd x` | go to the "x" directory ("change directory") |
+    | `cd ..` | `cd ..` | go to the parent directory (up one level) |
+    | `dir` | `ls` | get a listing of files/folders in the current directory |
+
 6. Type `git clone ` and paste the URL from your fork  
    (for example `git clone https://github.com/your_github_username/gre-training.git`)
 7. Press enter
