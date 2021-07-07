@@ -12,7 +12,7 @@ Before starting to edit gardens or create new gardens, you will need get a copy 
 1. From your own fork of the repo  
    (for example `https://github.com/your_github_username/gre-training`)
 2. Click on the green "Code" button
-3. Copy the clipboard icon to copy the URL  
+3. Click the clipboard icon to copy the URL  
    (for example `https://github.com/your_github_username/gre-training.git`)
 4. Open a command line window  
    ("Terminal" on Mac, or "Command Prompt" on Windows)
