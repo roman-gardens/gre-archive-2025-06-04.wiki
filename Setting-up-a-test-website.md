@@ -1,5 +1,3 @@
-# Setting up a test website for a github repo
-
 Note that the following steps require admin rights to the organization and repository.
 
 ## Create the test site
