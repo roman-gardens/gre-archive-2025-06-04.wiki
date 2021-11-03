@@ -41,7 +41,7 @@ Add the public key to the test repo:
 
 Next we'll create a GitHub action that can be used to deploy the test website:
 - Go back to the source repo <https://github.com/roman-gardens/gre>
-- Add a new file called something like `.github/workflows/publish-test-a.yml` that contains the following code, (replacing "test-a" with whatever you called your new repo):
+- Add a new file called something like `.github/workflows/publish-test-a.yml` that contains the following code, making sure to replace the 4 occurrences of "test-a" and "TEST_A" with whatever you called your new repo:
 
 ```yaml
 name: publish to test-a website
@@ -69,7 +69,7 @@ jobs:
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v2
         env:
-          ACTIONS_DEPLOY_KEY: ${{ secrets.ACTIONS_DEPLOY_KEY_TEST_B }}
+          ACTIONS_DEPLOY_KEY: ${{ secrets.ACTIONS_DEPLOY_KEY_TEST_A }}
           EXTERNAL_REPOSITORY: roman-gardens/test-a
           PUBLISH_BRANCH: main
           PUBLISH_DIR: ./docs
@@ -84,7 +84,7 @@ These steps have already been done for `test-a`, but they could be used again to
 
 ## Build the new test website
 
-Now, whenever we want to deploy a particular branch of the `gre` repo to the test website, we can follow these steps:
+Now that we have done the hard part of setting everything thing up, it will be fairly easy to regenerate the test website whenever we want to preview a particular branch of the source repo:
 
 * Go to the source repo <https://github.com/roman-gardens/gre>
 * Go to the "Actions" tab
