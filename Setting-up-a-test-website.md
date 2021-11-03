@@ -5,7 +5,9 @@ Note that the following steps require admin rights to the organization and repos
 Create a new repo for the organization and set up github pages:
 - Go to the main org page <https://github.com/roman-gardens/>
 - Click "New" to create a new repo
-- Name it something like `test-a` and give it an initial README file
+- Name it something like `test-a`
+- Make it public
+- Add a README file
 - From the new repo, click "Settings" > "Pages"
 - Under "source", set the branch to "main" and click "Save"
 
