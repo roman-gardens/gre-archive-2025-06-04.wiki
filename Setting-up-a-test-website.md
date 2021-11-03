@@ -1,6 +1,6 @@
 Note that the following steps require admin rights to the organization and repository.  (Alternatively, an individual user could follow these same steps to set up their own test website under their user account.)
 
-## Create the test site
+## Create the test repo
 
 Create a new repo for the organization and set up github pages:
 - Go to the main org page <https://github.com/roman-gardens/>
@@ -8,36 +8,46 @@ Create a new repo for the organization and set up github pages:
 - Name it something like `test-a`
 - Make it public
 - Add a README file
-- From the new repo, click "Settings" > "Pages"
-- Under "source", set the branch to "main" and click "Save"
+- Click the "Create repository" button
+
+## Create the test website
+
+- From the new repo, click "Settings" > "Pages" tab (on the left, near the bottom)
+- Under "Source", change "None" to the "main" branch
+- Click "Save"
 
 The site URL will be something like <https://roman-gardens.github.io/test-a/>  
-Go ahead and test it out in your browser.  It may take a minute to be set up, and will initially just be the blank README.
+Go ahead and test it out in your browser.  If it doesn't appear right away, wait a few moments and reload the page.  Once it is ready, the site will initially just have the name of the repo ("test-a").
 
 
 ## Set up deployment keys
 
-We need to set up deployment keys so that the test site has permissions to be deployed from the main repo.  From a command line, you can generate a pair of keys with the following command:
+We need to set up deployment keys so that the test site has permissions to be deployed from the main repo.
+
+From a command line, you can generate a pair of keys with the following command:
 
 ```sh
 ssh-keygen -t rsa -b 4096 -C "roman-gardens" -f mykeys -N ""
 ```
 
-You should get 2 new files in your current directory:
+You should now have 2 new files in your current directory:
 - mykeys (private key)
 - mykeys.pub (public key)
 
 Add the private key to the source repo:
 - Go to the source repo <https://github.com/roman-gardens/gre>
 - Settings > Secrets > "New repository secret"
-- Set the name to something like `ACTIONS_DEPLOY_KEY_TEST_B`
-- Set the value to the contents of the `mykeys` file
+- Set the name to something like `ACTIONS_DEPLOY_KEY_TEST_A`
+- Set the value to the entire contents of the `mykeys` file
+- Click the "Add secret" button
 
 Add the public key to the test repo:
 - Go to the new test repo <https://github.com/roman-gardens/test-a>
 - Settings > Deploy Key > Add deploy key
-- Set the title to something like `ACTIONS_DEPLOY_KEY_TEST_B`
-- Set the key to the contents of the `mykeys.pub` file
+- Set the title to something like `ACTIONS_DEPLOY_KEY_TEST_A`
+- Set the key to the entire contents of the `mykeys.pub` file
+- Check the box to "Allow write access"
+- Click the "Add key" button
 
 ## Create a GitHub action
 
@@ -90,8 +100,8 @@ Now that we have done the hard part of setting everything thing up, it will be f
 
 * Go to the source repo <https://github.com/roman-gardens/gre>
 * Go to the "Actions" tab
-* On the left, click on our new workflow called "publish to test-a"
-* On the right, click the "Run workflow" button and select the branch we would like to use
+* On the left, click on our new workflow called "publish to test-a website"
+* On the right, click the "Run workflow" button and select the branch you would like to use (if you are not using a special branch, then select "master" or "main")
 
 It usually takes 3-5 minutes for the process to run, using Hugo to generate the website files.  The page will automatically update when the process is complete.  After it finishes, it still might take a few more minutes for GitHub to build the actual website from the website files.  So the entire process may take 10 minutes or more.
 
