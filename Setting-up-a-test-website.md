@@ -1,4 +1,4 @@
-Note that the following steps require admin rights to the organization and repository.
+Note that the following steps require admin rights to the organization and repository.  (Alternatively, an individual user could follow these same steps to set up their own test website under their user account.)
 
 ## Create the test site
 
