@@ -36,14 +36,14 @@ You should now have 2 new files in your current directory:
 
 Add the private key to the source repo:
 - Go to the source repo <https://github.com/roman-gardens/gre>
-- Settings > Secrets > "New repository secret"
+- Settings > Secrets > Actions > "New repository secret"
 - Set the name to something like `ACTIONS_DEPLOY_KEY_TEST_A`
 - Set the value to the entire contents of the `mykeys` file
 - Click the "Add secret" button
 
 Add the public key to the test repo:
 - Go to the new test repo <https://github.com/roman-gardens/test-a>
-- Settings > Deploy Key > Add deploy key
+- Settings > Deploy Keys > Add deploy key
 - Set the title to something like `ACTIONS_DEPLOY_KEY_TEST_A`
 - Set the key to the entire contents of the `mykeys.pub` file
 - Check the box to "Allow write access"
@@ -56,38 +56,39 @@ Next we'll create a GitHub action that can be used to deploy the test website:
 - Add a new file called something like `.github/workflows/publish-test-a.yml` that contains the following code, making sure to replace the 4 occurrences of "test-a" and "TEST_A" with whatever you called your new repo:
 
 ```yaml
-name: publish to test-a website
+name: publish to test-a website repo
 
 on:
   workflow_dispatch:
     branches:
-      - main  # Set a branch to deploy
+      - main  # User can select branch to deploy when running the action
 
 jobs:
   build-deploy:
-    runs-on: ubuntu-18.04
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v1
+      - uses: actions/checkout@v4
+        with:
+          submodules: false
+          fetch-depth: 0
 
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.111.2'
           # extended: true
 
       - name: Build
         run: hugo --minify --baseURL "https://roman-gardens.github.io/test-a/"
 
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v2
-        env:
-          ACTIONS_DEPLOY_KEY: ${{ secrets.ACTIONS_DEPLOY_KEY_TEST_A }}
-          EXTERNAL_REPOSITORY: roman-gardens/test-a
-          PUBLISH_BRANCH: main
-          PUBLISH_DIR: ./docs
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          emptyCommits: false
-          commitMessage: ${{ github.event.head_commit.message }}
+          deploy_key: ${{ secrets.ACTIONS_DEPLOY_KEY_TEST_A }}
+          external_repository: roman-gardens/test-a
+          publish_branch: main
+          publish_dir: ./docs
+          commit_message: ${{ github.event.head_commit.message }}
 
 ```
 
