@@ -76,7 +76,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.111.2'
+          hugo-version: '0.145.0'
           # extended: true
 
       - name: Build
