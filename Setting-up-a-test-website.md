@@ -37,7 +37,7 @@ You should now have 2 new files in your current directory:
 
 Add the private key to the source repo:
 - Go to the source repo <https://github.com/roman-gardens/gre>
-- Settings > Secrets > Actions > "New repository secret"
+- Settings > Secrets and variables > Actions > "New repository secret"
 - Set the name to something like `ACTIONS_DEPLOY_KEY_TEST_A`
 - Set the value to the entire contents of the `mykeys` file
 - Click the "Add secret" button
