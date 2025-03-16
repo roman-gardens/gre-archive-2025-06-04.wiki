@@ -13,7 +13,8 @@ Create a new repo for the organization and set up github pages:
 ## Create the test website
 
 - From the new repo, click "Settings" > "Pages" tab (on the left, near the bottom)
-- Under "Source", change "None" to the "main" branch
+- Source = Deploy from a branch
+- Under "Branch", change "None" to the "main" branch
 - Click "Save"
 
 The site URL will be something like <https://roman-gardens.github.io/test-a/>  
